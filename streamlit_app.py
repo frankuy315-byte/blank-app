@@ -1,6 +1,5 @@
-import streamlit as st
+"""Legacy entry point — prefer `streamlit run reddit_story_forge_streamlit.py` or `run.ps1`."""
 
-st.title("🎈 My new app")
-st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
-)
+from reddit_story_forge_streamlit import main
+
+main()
