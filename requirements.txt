@@ -1,1 +1,4 @@
-streamlit
+streamlit>=1.32,<2
+gTTS>=2.5,<3
+faster-whisper>=1.0,<2
+av>=12,<16

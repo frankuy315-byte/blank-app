@@ -1,5 +1,15 @@
 .streamlit/secrets.toml
 
+# Generated media
+output/
+*.mp3
+*.srt
+
+# Keep backgrounds folder but ignore large clips
+backgrounds/*
+!backgrounds/README.md
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
